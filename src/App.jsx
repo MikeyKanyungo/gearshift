@@ -689,7 +689,7 @@ function Contact() {
                 </div>
                 <div className="form-group">
                   <label>Phone / WhatsApp</label>
-                  <input type="tel" placeholder="+260 XXX XXX XXX" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} />
+                  <input type="tel" placeholder="+260 777 600 184" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} />
                 </div>
               </div>
               <div className="form-group">
